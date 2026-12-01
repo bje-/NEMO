@@ -262,8 +262,6 @@ class CSVTraceGenerator(TraceGenerator):
             if np.any(np.isnan(cls.csvdata)):
                 raise AssertionError(msg)
             cls.csvfilename = filename
-        # pylint limitation: https://github.com/pylint-dev/pylint/issues/9250
-        # pylint: disable=unsubscriptable-object
         self.generation = cls.csvdata[::, column]
 
 
